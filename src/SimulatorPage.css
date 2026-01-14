@@ -1,0 +1,440 @@
+/* ==================== SIMULATOR PAGE SPECIFIC STYLES ==================== */
+
+.simulator-page .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.simulator-page .header h1 {
+  margin-bottom: 0;
+}
+
+.simulator-page .header h1::before,
+.simulator-page .header h1::after {
+  content: none;
+}
+
+.back-btn {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #333 0%, #222 100%);
+  border: 2px solid #444;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: linear-gradient(135deg, #444 0%, #333 100%);
+  border-color: #ff2800;
+}
+
+.header-spacer {
+  width: 180px;
+}
+
+/* Simulator Panels */
+.sim-panel {
+  margin-bottom: 1rem;
+}
+
+.sim-panel h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* Import button */
+.sim-import-btn {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
+  background: linear-gradient(135deg, #333 0%, #222 100%);
+  border: 2px dashed #555;
+  border-radius: 12px;
+  color: #aaa;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sim-import-btn:hover {
+  border-color: #ff2800;
+  color: #fff;
+}
+
+.sim-import-btn.loaded {
+  background: linear-gradient(135deg, #166534 0%, #14532d 100%);
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+
+.sim-hint {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #666;
+  text-align: center;
+}
+
+/* Scenario Panel */
+.scenario-panel {
+  flex: 1;
+}
+
+.scenario-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #0a0a0a;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border: 2px solid #333;
+}
+
+.scenario-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scenario-description {
+  text-align: center;
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.scenario-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.scenario-placeholder span {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.scenario-placeholder p {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Current gesture */
+.current-gesture {
+  background: #0a0a0a;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.current-gesture h3 {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 0.75rem;
+}
+
+.gesture-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+}
+
+.gesture-display.stop {
+  background: rgba(239, 68, 68, 0.2);
+  border: 2px solid #ef4444;
+}
+
+.gesture-display.hurry {
+  background: rgba(245, 158, 11, 0.2);
+  border: 2px solid #f59e0b;
+}
+
+.gesture-display.go {
+  background: rgba(34, 197, 94, 0.2);
+  border: 2px solid #22c55e;
+}
+
+.gesture-icon {
+  font-size: 2rem;
+}
+
+.gesture-label {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.gesture-display.stop .gesture-label { color: #ef4444; }
+.gesture-display.hurry .gesture-label { color: #f59e0b; }
+.gesture-display.go .gesture-label { color: #22c55e; }
+
+.no-gesture {
+  color: #666;
+  font-style: italic;
+}
+
+/* Select answer button */
+.select-answer-btn {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+}
+
+.select-answer-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+/* Selected answer */
+.selected-answer {
+  background: #0a0a0a;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  border: 2px solid #22c55e;
+}
+
+.selected-answer h3 {
+  font-size: 0.9rem;
+  color: #22c55e;
+  margin-bottom: 0.75rem;
+}
+
+.gesture-display.locked {
+  position: relative;
+}
+
+.locked-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 1.2rem;
+}
+
+/* Reset answer button */
+.reset-answer-btn {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid #666;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: transparent;
+  color: #888;
+}
+
+.reset-answer-btn:hover {
+  border-color: #ff2800;
+  color: #fff;
+}
+
+/* Feedback */
+.feedback {
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.feedback.correct {
+  background: rgba(34, 197, 94, 0.2);
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+
+.feedback.incorrect {
+  background: rgba(239, 68, 68, 0.2);
+  border: 2px solid #ef4444;
+  color: #ef4444;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Confirm button */
+.confirm-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.confirm-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
+}
+
+.confirm-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==================== TEST RESULTS SCREEN ==================== */
+
+.test-results-screen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.results-card {
+  background: linear-gradient(145deg, #1c1c1c 0%, #141414 100%);
+  border-radius: 24px;
+  padding: 3rem;
+  text-align: center;
+  border: 3px solid #ff2800;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  max-width: 500px;
+  width: 100%;
+}
+
+.results-card h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.score-display {
+  margin-bottom: 1.5rem;
+}
+
+.score-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  border: 4px solid #ff2800;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 0 30px rgba(255, 40, 0, 0.3);
+}
+
+.score-number {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #22c55e;
+  line-height: 1;
+}
+
+.score-total {
+  font-size: 1.5rem;
+  color: #888;
+}
+
+.score-percentage {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffd700;
+  margin-bottom: 1rem;
+}
+
+.score-message {
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.score-message.perfect {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+  border: 2px solid #22c55e;
+}
+
+.score-message.good {
+  background: rgba(245, 158, 11, 0.2);
+  color: #f59e0b;
+  border: 2px solid #f59e0b;
+}
+
+.score-message.needs-practice {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  border: 2px solid #ef4444;
+}
+
+.results-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.restart-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.restart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
+}
+
+.back-to-theory-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: 2px solid #666;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: transparent;
+  color: #888;
+}
+
+.back-to-theory-btn:hover {
+  border-color: #ff2800;
+  color: #fff;
+}
