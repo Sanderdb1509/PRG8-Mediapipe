@@ -2,6 +2,8 @@
 
 Een hulptool voor rij-instructeurs waarmee leerlingen kunnen oefenen met verkeerssituaties door middel van handgebaren. De app herkent handgebaren via de webcam en koppelt deze aan stoplicht-acties.
 
+## Draait live op www.sanderdenbutter.nl
+
 ## Installatie
 
 Zorg dat je Node.js hebt geïnstalleerd (versie 20.19+ of 22.12+).
